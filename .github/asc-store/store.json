@@ -21,6 +21,14 @@
    "store/ios/4-snow.png",
    "store/ios/5-hidden.png",
    "store/ios/6-menu.png"
+  ],
+  "APP_IPAD_PRO_3GEN_129": [
+   "store/ipad/1-scrape.png",
+   "store/ipad/2-windscreen.png",
+   "store/ipad/3-reveal.png",
+   "store/ipad/4-snow.png",
+   "store/ipad/5-hidden.png",
+   "store/ipad/6-menu.png"
   ]
  },
  "age_rating": {
