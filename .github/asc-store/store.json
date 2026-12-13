@@ -1,0 +1,100 @@
+{
+ "name": "Frost Swipe",
+ "app_id": "6841434505",
+ "ref_apps": [],
+ "app_name": "Frost Swipe: Scrape & Reveal",
+ "subtitle": "Clear the ice in five swipes",
+ "privacy_url": "https://halfgridgames-ai.github.io/privacy.html",
+ "support_url": "https://halfgridgames-ai.github.io/",
+ "version": "1.0.0",
+ "copyright": "2026 Half Grid Games",
+ "description_file": "store/appstore-description.txt",
+ "keywords": "frost,ice,scraper,window,winter,satisfying,asmr,snow,relaxing,clean,wipe,fog,puzzle,cozy,casual",
+ "promo": "Winter is here! Scrape frozen windows clear in five swipes and find what's hidden underneath.",
+ "subcategory": "GAMES_CASUAL",
+ "subcategory2": "GAMES_CASUAL",
+ "screenshots": {
+  "APP_IPHONE_67": [
+   "store/ios/1-scrape.png",
+   "store/ios/2-windscreen.png",
+   "store/ios/3-reveal.png",
+   "store/ios/4-snow.png",
+   "store/ios/5-hidden.png",
+   "store/ios/6-menu.png"
+  ]
+ },
+ "age_rating": {
+  "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+  "contests": "NONE",
+  "gamblingSimulated": "NONE",
+  "gunsOrOtherWeapons": "NONE",
+  "horrorOrFearThemes": "NONE",
+  "matureOrSuggestiveThemes": "NONE",
+  "medicalOrTreatmentInformation": "NONE",
+  "profanityOrCrudeHumor": "NONE",
+  "sexualContentGraphicAndNudity": "NONE",
+  "sexualContentOrNudity": "NONE",
+  "violenceCartoonOrFantasy": "NONE",
+  "violenceRealistic": "NONE",
+  "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+  "ageAssurance": false,
+  "gambling": false,
+  "healthOrWellnessTopics": false,
+  "lootBox": false,
+  "messagingAndChat": false,
+  "parentalControls": false,
+  "unrestrictedWebAccess": false,
+  "userGeneratedContent": false,
+  "datingAndRelationships": false,
+  "sharedLocation": false,
+  "socialMedia": false,
+  "socialMediaAgeRestricted": false,
+  "advertising": true
+ },
+ "exclude_territories": [
+  "CHN"
+ ],
+ "review": {
+  "contactFirstName": "Joseph",
+  "contactLastName": "Burgess",
+  "contactEmail": "halfgridgames@gmail.com",
+  "contactPhone": "+447404611085",
+  "demoAccountRequired": false,
+  "notes": "Frost Swipe is a free, offline frost-scraping casual game for all ages. No account or login is needed.\n\nHow to play: drag a finger across the frozen window to scrape it. Each drag is one swipe and you get five. Clear enough of the glass to pass the level and more for three stars. Level 1 shows a short tutorial.\n\nExternal services: Google AdMob for ads (max content rating PG; interstitials only between levels from level 12, at least 100 seconds apart; optional rewarded videos), the Google UMP consent form and Apple's App Tracking Transparency prompt shown after the first finished level, and Apple in-app purchases (Shop on the home screen; Restore purchases is in the shop). No account or login. Progress is stored only on the device. No regional differences. All art and sounds were made for this game."
+ },
+ "iap_review_shot": "store/iap-review.png",
+ "iaps": [
+  {
+   "id": "fs_remove_ads",
+   "ref": "Remove ads",
+   "type": "NON_CONSUMABLE",
+   "gbp": 2.99,
+   "name": "Remove ads",
+   "desc": "No more ads between levels."
+  },
+  {
+   "id": "fs_coins_600",
+   "ref": "600 coins",
+   "type": "CONSUMABLE",
+   "gbp": 0.99,
+   "name": "600 coins",
+   "desc": "For extra swipes and wide blades."
+  },
+  {
+   "id": "fs_coins_2500",
+   "ref": "2,500 coins",
+   "type": "CONSUMABLE",
+   "gbp": 2.99,
+   "name": "2,500 coins",
+   "desc": "Enough for a new scraper too."
+  },
+  {
+   "id": "fs_scraper_pack",
+   "ref": "Scraper pack",
+   "type": "NON_CONSUMABLE",
+   "gbp": 1.99,
+   "name": "Scraper pack",
+   "desc": "The Gold and Crystal scrapers."
+  }
+ ]
+}
